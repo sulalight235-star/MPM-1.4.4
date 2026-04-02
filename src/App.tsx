@@ -312,6 +312,12 @@ export default function App() {
                           >
                             <Plus size={14} /> 添加提报展示字段
                           </button>
+                          <button
+                            onClick={() => openLog(null)}
+                            className="flex items-center gap-2 px-4 py-2 bg-white border border-slate-300 text-slate-600 text-[12px] font-bold rounded hover:bg-slate-50 transition-all active:scale-95"
+                          >
+                            <History size={14} /> 操作记录
+                          </button>
                         </div>
                       </div>
 
@@ -374,12 +380,6 @@ export default function App() {
                                       className="p-2 text-red-400 hover:bg-red-50 rounded-lg transition-all text-xs"
                                     >
                                       移除
-                                    </button>
-                                    <button
-                                      onClick={() => openLog(field.name)}
-                                      className="p-2 text-slate-500 hover:bg-slate-50 rounded-lg transition-all text-xs"
-                                    >
-                                      操作记录
                                     </button>
                                   </div>
                                 </td>
